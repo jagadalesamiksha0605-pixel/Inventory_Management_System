@@ -2,6 +2,10 @@
 
 A manufacturing inventory management application with plant-level workflows, dashboards, analytics, and reporting.
 
+## Application Preview
+    - Dashboard
+    ![Inventory Management System Dashboard](Screenshots/dashboard.jpeg)
+
 ## Technology
 
 - Frontend: React and Vite
