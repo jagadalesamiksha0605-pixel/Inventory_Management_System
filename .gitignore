@@ -1,0 +1,44 @@
+# Frontend dependencies and build files
+node_modules/
+dist/
+
+# Python virtual environment and cache
+backend/.venv/
+backend/venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pytest-run/
+
+# Environment variables and secrets
+.env
+.env.*
+backend/.env
+backend/.env.*
+
+# Database files and backups
+*.dump
+*.sql
+*.sqlite
+*.sqlite3
+*.db
+
+# Project backups
+_backup_before_data_update/
+_backup_before_identity_rename/
+_backup_before_dashboard_access_change/
+_backup_before_plant_name_update/
+_backup*/
+
+# Logs
+*.log
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Diagnostic output
+backend/rbac_probe_out.txt
