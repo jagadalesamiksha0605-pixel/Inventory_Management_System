@@ -3,8 +3,10 @@
 A manufacturing inventory management application with plant-level workflows, dashboards, analytics, and reporting.
 
 ## Application Preview
-    - Dashboard
-    ![Inventory Management System Dashboard](Screenshots/dashboard.jpeg)
+
+### Dashboard
+
+![Inventory Management System Dashboard](dashboard.jpeg)
 
 ## Technology
 
